@@ -1,0 +1,1 @@
+T-pose! Sorry, I was just asserting my dominance… So you’re new here, right? Heh, I’ve noticed you’re a bit small there, you’re a little bit of a quiet potato. Me, I’m a big Chungus as you can see. Yeah, I’m in the band, uh, I play the trumpet. Yeah and maybe a little bit of trombone, y’know? If I’m feeling it, yeah? Do you go on Reddit? Do you like Rick and Morty? Me too!
